@@ -2,7 +2,7 @@
     <header>
 
       <!-- Nav Bar -->
-      <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}">
+      <nav id="navbar" class="navbar navbar-light navbar-expand-md {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}">
         <div class="container">
           {% if page.permalink != '/' -%}
           <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
@@ -101,6 +101,9 @@
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="{{ '/gamedevbench/' | relative_url }}">GameDevBench</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://interaction-judge.github.io/">Interaction-as-a-Judge</a>
               </li>
 
               {%- if site.enable_darkmode %}

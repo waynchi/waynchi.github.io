@@ -240,13 +240,17 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: "interaction-judge-csd-blog" # review copy of the CSD PhD blog post
+    values:
+      sitemap: false
 
 # -----------------------------------------------------------------------------
 # Jekyll Minifier
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ['robots.txt']
+  exclude: ['robots.txt', 'interaction-judge-csd-blog/*']
   uglifier_args:
     harmony: true
 
