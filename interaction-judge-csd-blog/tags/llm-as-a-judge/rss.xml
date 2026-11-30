@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+      <title>CMU CSD PhD Blog - LLM-as-a-Judge</title>
+      <link>/interaction-judge-csd-blog</link>
+      <description></description>
+      <generator>Zola</generator>
+      <language>en</language>
+      <atom:link href="/interaction-judge-csd-blog/tags/llm-as-a-judge/rss.xml" rel="self" type="application/rss+xml"/>
+      <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Interaction-as-a-Judge</title>
+          <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+          <author>Wayne Chi</author>
+          <link>/interaction-judge-csd-blog/2026/interaction-as-a-judge/</link>
+          <guid>/interaction-judge-csd-blog/2026/interaction-as-a-judge/</guid>
+          <description><![CDATA[This post is based on our paper Interaction-as-a-Judge, which is joint work with I-Hung Hsu, Li Chen, Wei-Lin Chiang, Ion Stoica, Anastasios Nikolas Angelopoulos, Ameet Talwalkar, Chris Donahue, and Cho-Jui Hsieh. Work done as part of an internship at Arena.
+We study Interaction-… ]]></description>
+      </item>
+    </channel>
+</rss>
