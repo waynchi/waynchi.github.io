@@ -21,7 +21,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Hi, my name is Wayne. I am a third year Ph.D. Student in the [Computer Science Department](https://csd.cmu.edu/) at CMU advised by [Chris Donahue](https://chrisdonahue.com/) and [Ameet Talwalkar](https://www.cs.cmu.edu/~atalwalk/). I am funded by the [2025 NDSEG Fellowship](https://ndseg.sysplus.com/NDSEG/Awardees/FY2025).
+Hi, my name is Wayne. I am a fourth-year Ph.D. student in the [Computer Science Department](https://csd.cmu.edu/) at CMU advised by [Chris Donahue](https://chrisdonahue.com/) and [Ameet Talwalkar](https://www.cs.cmu.edu/~atalwalk/). I am funded by the [2025 NDSEG Fellowship](https://ndseg.sysplus.com/NDSEG/Awardees/FY2025).
 
 I work on applications of machine learning that support human creativity with a focus on game development. My work includes human-centric code evaluation ([1](https://arxiv.org/abs/2502.09328), [2](https://arxiv.org/abs/2511.04486)) and agentic game development ([3](/gamedevbench/)). I have also worked on music ([4](/publications/#chi2020generating), [5](/publications/#muhamed2021symbolic)), healthcare, and space automation ([6](/publications/#chi2018embedding), [7](/publications/#chien2020automated)).
 
